@@ -29,13 +29,18 @@ src/
 
 - Solo componentes funcionales. Sin clases.
 - El componente recibe datos por props; no hace `fetch` directo (eso va en un hook).
-- Lógica pura (cálculos) fuera del componente, en funciones testeables.
+- Lógica pura (cálculos) fuera del componente, en `src/<tema>.ts`, con JSDoc de una línea y su propio test.
 - Sin estado global ni librerías nuevas.
 
 ## Límites propios
 
-- Componente: máximo 60 líneas de JSX + lógica.
-- Props: máximo 5. Más → agrupar en un objeto tipado.
+- Componente: máximo 40 líneas de JSX + lógica.
+- Props: máximo 3. Más → agrupar en un objeto tipado.
+
+## Accesibilidad
+
+- Cada componente de datos usa un elemento semántico (`article`, `li`, `table`) con nombre accesible.
+- Un estado (por ejemplo, quién ganó) no se indica solo con color: también con texto o `aria-label`.
 
 ## TypeScript
 
