@@ -24,3 +24,10 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev` (puerto 3000)
+
+## Implementado: resultados y partidos
+
+- `POST /partidos`: carga un partido nuevo (`201`). Responde `400` si falta un campo o el tipo es incorrecto y `422` si hay goles negativos, un equipo inexistente o local igual a visitante.
+- `GET /equipos/{id}/partidos`: partidos del equipo (local o visitante) ordenados por fecha; `404` si no existe.
+- Lógica en `src/partidos.service.ts`. Spec: `specs/resultados-partidos/`.
+- Probar: `npm run dev` y `POST http://localhost:3000/partidos` con el JSON de arriba (sin `id`); luego `GET /equipos/boca/partidos`.

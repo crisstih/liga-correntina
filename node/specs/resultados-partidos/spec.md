@@ -1,7 +1,7 @@
 # Resultados y partidos de un equipo
 
 **Módulo:** node
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 La API solo lista equipos. Falta cargar el resultado de un partido y consultar los partidos de un equipo.
