@@ -1,7 +1,7 @@
 # Tarjeta de resultado
 
 **Módulo:** react
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 La portada solo lista equipos. Se quiere ver cada partido en una tarjeta y que se note quién ganó.

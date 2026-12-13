@@ -10,3 +10,10 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Implementado: tarjeta de resultado
+
+- Debajo de los equipos, cada partido se ve en una tarjeta (`src/components/TarjetaPartido.tsx`): fecha, equipos y marcador.
+- El ganador va en negrita y con el texto "Ganó …"; si empatan dice "Empate" y si no se jugó, "Por jugar" (sin marcador).
+- El cálculo está en `src/partidos.ts`. Spec: `specs/tarjeta-partido/`.
+- Probar: `npm run dev` y abrir http://localhost:5173.
